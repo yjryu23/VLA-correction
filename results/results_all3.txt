@@ -1,0 +1,66 @@
+trial_id,kind,task,color,position,stage,max_stage,success,anomaly,note,elapsed_s,n_chunks,lat_med_ms,label,recipe,inference,ckpt,timestamp
+S01,single,give,초,왼,4,4,1,0,,32.4,8,1939,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:03:09
+S02,single,give,빨,왼,4,4,1,0,,31.2,7,1876,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:04:07
+S03,single,pick,빨,왼,2,3,0,0,,41.7,11,1846,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:05:18
+S04,single,give,노,오,4,4,1,0,,24.6,6,2725,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:06:10
+S05,single,pick,초,왼,2,3,0,0,,26.9,6,1887,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:07:20
+S06,single,give,빨,오,4,4,1,0,,23.8,6,1903,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:08:13
+S07,single,give,노,왼,4,4,1,0,,26.7,6,1848,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:09:05
+S08,single,pick,빨,중,2,3,0,0,,23.4,6,1867,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:09:56
+S09,single,pick,초,중,3,3,1,0,,18.8,4,1848,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:10:43
+S10,single,give,초,오,4,4,1,0,,25.6,6,2729,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:11:37
+S11,single,give,초,중,2,4,0,0,,18.8,4,2736,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:12:36
+S12,single,pick,빨,오,3,3,1,0,,22.6,5,1893,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:13:29
+S13,single,pick,노,오,3,3,1,0,,23.3,5,2725,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:14:21
+S14,single,pick,초,오,3,3,1,0,,24.3,5,1870,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:15:11
+S15,single,pick,노,중,3,3,1,0,,16.7,4,1876,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:16:48
+S16,single,pick,노,왼,3,3,1,0,,19.6,4,1859,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:17:32
+S17,single,give,노,중,1,4,0,0,손과 큐브 사이를 맴돌았음,62.2,16,1878,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:19:20
+S18,single,give,빨,중,4,4,1,0,,28.8,7,1895,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:20:18
+C1,cont,give,빨,오>중>왼,4/2/0,4,1,0,,105.8,27,1871,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:22:58
+C2,cont,give,노,오>중>왼,4/4/4,4,3,0,,80.3,21,1894,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:24:50
+C3,cont,give,초,오>중>왼,4/2/0,4,1,0,,70.3,17,1902,fp32,none,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:26:24
+trial_id,kind,task,color,position,stage,max_stage,success,anomaly,note,elapsed_s,n_chunks,lat_med_ms,label,recipe,inference,ckpt,timestamp
+S01,single,give,초,왼,4,4,1,0,,33.1,7,2842,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:20:13
+S02,single,give,빨,왼,4,4,1,0,,32.8,7,2803,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:21:17
+S03,single,pick,빨,왼,3,3,1,0,,23.6,5,1913,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:22:04
+S04,single,give,노,오,3,4,0,0,,24.5,6,2761,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:23:00
+S05,single,pick,초,왼,3,3,1,0,,22.8,5,1930,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:23:51
+S06,single,give,빨,오,4,4,1,0,,26.9,7,1946,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:24:49
+S07,single,give,노,왼,4,4,1,0,,31.1,7,1958,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:25:52
+S08,single,pick,빨,중,3,3,1,0,,20.3,5,1927,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:26:36
+S09,single,pick,초,중,3,3,1,0,,20.8,5,1958,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:27:23
+S10,single,give,초,오,4,4,1,0,,24.5,5,1927,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:28:20
+S11,single,give,초,중,4,4,1,0,,23.2,6,1953,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:29:22
+S12,single,pick,빨,오,3,3,1,0,,19.6,5,1940,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:30:08
+S13,single,pick,노,오,3,3,1,0,,24.6,5,2811,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:31:01
+S14,single,pick,초,오,3,3,1,0,,22.1,5,2802,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:31:51
+S15,single,pick,노,중,3,3,1,0,,23.8,5,1930,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:32:41
+S16,single,pick,노,왼,3,3,1,0,,21.9,5,1928,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:33:37
+S17,single,give,노,중,4,4,1,0,,21.1,4,2817,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:34:28
+S18,single,give,빨,중,4,4,1,0,,24.5,6,1938,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:35:20
+C1,cont,give,빨,오>중>왼,4/4/2,4,2,0,,87.1,22,1962,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:37:19
+C2,cont,give,노,오>중>왼,4/4/4,4,3,0,,70.2,18,1968,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:38:55
+C3,cont,give,초,오>중>왼,4/2/4,4,2,0,,91.3,24,1974,w8,recipes/w8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:40:54
+trial_id,kind,task,color,position,stage,max_stage,success,anomaly,note,elapsed_s,n_chunks,lat_med_ms,label,recipe,inference,ckpt,timestamp
+S01,single,give,초,왼,2,4,0,1,큐브 위치와 관계 없는 곳을 맴돌음,33.1,10,1193,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:35:13
+S02,single,give,빨,왼,4,4,1,1,ㄸ,25.4,7,1146,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:36:20
+S03,single,pick,빨,왼,2,3,0,1,,40.2,12,1144,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:37:34
+S04,single,give,노,오,1,4,0,0,,64.6,20,1157,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:39:24
+S05,single,pick,초,왼,2,3,0,0,,21.0,6,1150,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:40:14
+S06,single,give,빨,오,4,4,1,0,some tries.. but,36.6,11,1143,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:42:11
+S07,single,give,노,왼,4,4,1,0,,23.1,7,1168,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:43:06
+S08,single,pick,빨,중,3,3,1,0,few tries...,31.1,9,1163,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:44:24
+S09,single,pick,초,중,2,3,0,0,,40.8,12,1196,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:45:40
+S10,single,give,초,오,1,4,0,0,trying left side of the cubee,55.0,17,1160,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:47:24
+S11,single,give,초,중,1,4,0,0,trying right side of the cube,32.6,10,1190,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:48:38
+S12,single,pick,빨,오,3,3,1,0,,26.4,8,1150,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:49:35
+S13,single,pick,노,오,1,3,0,0,,54.5,17,1162,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:51:04
+S14,single,pick,초,오,3,3,1,0,,19.2,5,1145,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:51:49
+S15,single,pick,노,중,3,3,1,0,,22.6,7,1151,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:52:47
+S16,single,pick,노,왼,3,3,1,0,,17.1,5,1149,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:53:40
+S17,single,give,노,중,2,4,0,0,,13.8,4,1132,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:54:28
+S18,single,give,빨,중,2,4,0,0,,40.1,13,1159,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:55:40
+C1,cont,give,빨,오>중>왼,2/1/0,4,0,0,,68.1,22,1157,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:57:28
+C2,cont,give,노,오>중>왼,1/0/4,4,1,0,,101.3,32,1163,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 20:59:48
+C3,cont,give,초,오>중>왼,4/4/4,4,3,0,,65.7,21,1162,w8a8,recipes/w8a8_uniform.json,sync,/home/swanee/ckpts/fixed_20k/pretrained_model,2026-12-10 21:01:32

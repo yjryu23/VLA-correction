@@ -1,0 +1,44 @@
+카메라 이름 연결: {'observation.images.top': 'observation.images.camera1', 'observation.images.wrist': 'observation.images.camera2'}
+W1210 19:27:01.115000 38034 site-packages/torch/utils/_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1210 19:27:01.144000 38034 site-packages/torch/utils/_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights:   0%|          | 1/489 [00:00<00:58,  8.37it/s]Loading weights:   9%|▉         | 46/489 [00:00<00:01, 233.34it/s]Loading weights:  21%|██        | 101/489 [00:00<00:01, 361.45it/s]Loading weights:  31%|███       | 150/489 [00:00<00:00, 397.82it/s]Loading weights:  44%|████▎     | 213/489 [00:00<00:00, 460.56it/s]Loading weights:  57%|█████▋    | 277/489 [00:00<00:00, 494.96it/s]Loading weights:  84%|████████▍ | 413/489 [00:00<00:00, 748.25it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 598.77it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+기준점 (FP, 잡음만 바꿈): act_rel_l2=0.1496
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights:   6%|▋         | 31/489 [00:00<00:01, 309.94it/s]Loading weights:  17%|█▋        | 81/489 [00:00<00:00, 421.71it/s]Loading weights:  30%|██▉       | 146/489 [00:00<00:00, 514.58it/s]Loading weights:  43%|████▎     | 209/489 [00:00<00:00, 554.67it/s]Loading weights:  67%|██████▋   | 330/489 [00:00<00:00, 785.72it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 820.59it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+
+name | bits | act_bits | backend | targets | w8_targets | n_quant_linear | stored_mb | ideal_mb | lat_ms_median | lat_ms_p90 | noise_act_rmse | noise_act_max_abs | noise_act_rel_l2 | act_rmse | act_max_abs | act_rel_l2
+fp | 0 | 0 | - | - | - | 0 | 1717 | 1717 | 2677 | 3533 | 0.1467 | 1.925 | 0.1496 |  |  | 
+w8a8-x86_vision+connector+text+expert+heads__emb8 | 8 | 8 | x86 | vision+connector+text+expert+heads | - | 302 | 570.4 | 570.4 | 1704 | 2576 |  |  |  | 0.2229 | 2.334 | 0.2273
+recipe 저장: recipes/w8a8_uniform.json
+카메라 이름 연결: {'observation.images.top': 'observation.images.camera1', 'observation.images.wrist': 'observation.images.camera2'}
+W1210 19:31:22.172000 44402 site-packages/torch/utils/_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1210 19:31:22.202000 44402 site-packages/torch/utils/_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 5676.26it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+기준점 (FP, 잡음만 바꿈): act_rel_l2=0.1496
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 6344.51it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+
+name | bits | act_bits | backend | targets | w8_targets | n_quant_linear | stored_mb | ideal_mb | lat_ms_median | lat_ms_p90 | noise_act_rmse | noise_act_max_abs | noise_act_rel_l2 | act_rmse | act_max_abs | act_rel_l2
+fp | 0 | 0 | - | - | - | 0 | 1717 | 1717 | 2730 | 3581 | 0.1467 | 1.925 | 0.1496 |  |  | 
+w8_vision+connector+text+expert+heads__emb8 | 8 | 0 | torchao | vision+connector+text+expert+heads | - | 302 | 570.7 | 569.7 | 2848 | 3693 |  |  |  | 0.01411 | 0.1783 | 0.01439
+recipe 저장: recipes/w8_uniform.json
