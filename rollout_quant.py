@@ -20,7 +20,7 @@ import time
 from pathlib import Path
 
 import torch
-
+from quantize_smolvla import X86Int8Linear, Int8Embedding
 
 def _pop_arg(name: str, default: str | None) -> str | None:
     """lerobot 파서가 모르는 인자를 sys.argv 에서 빼낸다 (--name X / --name=X 둘 다)."""
