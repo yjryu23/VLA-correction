@@ -159,6 +159,16 @@ ENV/
 env.bak/
 venv.bak/
 
+# Model weights
+w8a8_uniform/
+fp32/
+*.pt
+*.safetensors
+
+# Correction outputs
+correction_outputs/
+measurements/
+
 # Conda environments
 conda-meta/
 
