@@ -9,7 +9,7 @@ from .jacobian import validate_jacobian, correction_step
 @dataclass(frozen=True)
 class Settings:
     # MOCK settings, not validated on SO-101.
-    tolerance_mm: float = 2.0
+    tolerance_mm: float = 15.0
     max_initial_error_mm: float = 40.
     max_iterations: int = 30
     max_step_deg: float = 1.
