@@ -1,0 +1,8 @@
+{"time": 1798029414.6133497, "status": "start_pose_recorded", "pose": [0.6593406593406593, -103.2967032967033, 100.43956043956044, 73.8021978021978, -14.10989010989011, 41.944074567243675]}
+{"time": 1798029419.4384987, "status": "start_cube", "observed_cube": [222.68, 201.165], "anchor": [229.15, 214.20499999999998], "shift_px": 14.556871229766367, "green_frames": 20, "std": [0.06010615609070007, 0.0661135387042624]}
+{"time": 1798029419.4386873, "status": "cube_observation_uncertain", "note": "Use fixed anchor only if operator verifies actual fixed physical scene at APPROACH"}
+{"time": 1798029419.4388156, "status": "start_verified", "pose": [0.6593406593406593, -103.2967032967033, 100.43956043956044, 73.8021978021978, -14.10989010989011, 41.944074567243675], "cube": [222.68, 201.165]}
+{"time": 1798029425.3907747, "status": "open_goal_verified", "goal": 41.944074567243675, "present": 41.944074567243675}
+{"time": 1798029429.6293898, "status": "approach_gripper_held", "held_goal": 41.944074567243675, "first_policy_goal": 36.3614501953125}
+{"time": 1798029446.7034135, "status": "stopped", "reason": "Previous goal did not settle; no hold overwrite or new motion"}
+{"time": 1798029446.7038305, "status": "run_end", "correction_considered": true, "policy_resumed": false}

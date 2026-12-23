@@ -1,0 +1,4 @@
+{"time": 1798023898.8061109, "status": "start_pose_recorded", "pose": [5.318681318681318, -103.64835164835165, 98.24175824175825, 75.12087912087912, 5.318681318681318, 44.607190412782955]}
+{"time": 1798023904.0198178, "status": "start_cube", "observed_cube": [224.275, 198.4], "anchor": [237.915, 211.26], "shift_px": 18.746444996318615, "green_frames": 20, "std": [0.07452516353554786, 0.07937883848986421]}
+{"time": 1798023904.0200827, "status": "stopped", "reason": "Start cube not stable or differs from validated position; no motion"}
+{"time": 1798023904.0203414, "status": "run_end", "correction_considered": false, "policy_resumed": false}

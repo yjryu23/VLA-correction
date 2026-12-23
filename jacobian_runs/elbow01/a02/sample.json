@@ -1,0 +1,76 @@
+{
+  "pose": [
+    5.758241758241758,
+    2.5494505494505493,
+    8.131868131868131,
+    75.2967032967033,
+    -14.197802197802197,
+    42.01065246338216
+  ],
+  "joint_drift": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "feature": {
+    "f": [
+      68.99533381210682,
+      111.01520633298821
+    ],
+    "length": 84.68808652933423,
+    "angle": -77.00741159267263,
+    "cube": [
+      237.915,
+      211.26
+    ]
+  },
+  "feature_median": [
+    69.00322710651348,
+    111.04582304470212
+  ],
+  "feature_std": [
+    0.36891406118917475,
+    0.13320928827291728
+  ],
+  "xy_std": {
+    "pink": [
+      0.16555260996633944,
+      0.08632239312921788
+    ],
+    "blue": [
+      0.18314657153948233,
+      0.1155835436191309
+    ],
+    "green": null
+  },
+  "representative_frame": 19,
+  "frames": 30,
+  "frames_total": 30,
+  "detection_counts": {
+    "pink": 30,
+    "blue": 30,
+    "green": 0
+  },
+  "observed_cube": null,
+  "cube_anchor": [
+    237.915,
+    211.26
+  ],
+  "cube_shift_px": null,
+  "cube_reviewed": true,
+  "time": 1798026162.9715774,
+  "keys": [
+    "shoulder_pan.pos",
+    "shoulder_lift.pos",
+    "elbow_flex.pos",
+    "wrist_flex.pos",
+    "wrist_roll.pos",
+    "gripper.pos"
+  ],
+  "camera": "/dev/video0",
+  "port": "/dev/ttyACM0",
+  "robot_id": "my_follower"
+}

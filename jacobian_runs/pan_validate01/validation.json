@@ -1,0 +1,26 @@
+{
+  "J": [
+    0.5012824229387868,
+    -5.054198717920718
+  ],
+  "anchor": [
+    237.915,
+    211.26
+  ],
+  "reference_feature": [
+    21.637437144631637,
+    92.61499863516079
+  ],
+  "saved_reference_difference_px": 0.2004208721304863,
+  "perturbation_actual_deg": -1.1428571428571432,
+  "prediction_error_px": 0.16948884325533514,
+  "correction_proposal_deg": 1.1758408583830469,
+  "correction_actual_deg": 0.7912087912087911,
+  "before_error_px": 5.972147420196486,
+  "after_error_px": 1.941727845167626,
+  "before_pan_projected_error_px": 5.972091986365485,
+  "after_pan_projected_error_px": 1.9328388297310257,
+  "reduction_percent": 67.48694048306425,
+  "pass_visual_pilot": true,
+  "warning": "Single local vision pilot only; not a grasp or W8A8 success test."
+}

@@ -1,0 +1,80 @@
+{
+  "status": "measured",
+  "J": [
+    [
+      0.2052762620719933,
+      0.8608042342266109
+    ],
+    [
+      -5.067966828044841,
+      -0.9111123951962998
+    ]
+  ],
+  "anchor": [
+    229.15,
+    214.20499999999998
+  ],
+  "before_error_px": 42.32462304199872,
+  "after_error_px": 35.46904681907517,
+  "reduction_percent": 16.19760727962246,
+  "actual_joint_delta": [
+    1.4065934065934065,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "moves": [
+    {
+      "axis": "shoulder_pan.pos",
+      "requested_deg": 2.0,
+      "actual_deg": 1.4065934065934065,
+      "df": [
+        1.0403582430731682,
+        -6.859680118406402
+      ],
+      "prediction_error_px": 0.7982673175423276,
+      "before_error_px": 42.32462304199872,
+      "after_error_px": 35.46904681907517
+    }
+  ],
+  "geometry_warnings": [
+    {
+      "shoulder_pan.pos": {
+        "current": -0.6593406593406593,
+        "measured_min": 5.054945054945055,
+        "measured_max": 6.637362637362638
+      },
+      "shoulder_lift.pos": {
+        "current": 22.593406593406595,
+        "measured_min": 27.604395604395606,
+        "measured_max": 27.692307692307693
+      },
+      "elbow_flex.pos": {
+        "current": -15.340659340659341,
+        "measured_min": -18.065934065934066,
+        "measured_max": -16.043956043956044
+      }
+    },
+    {
+      "shoulder_pan.pos": {
+        "current": 0.7472527472527473,
+        "measured_min": 5.054945054945055,
+        "measured_max": 6.637362637362638
+      },
+      "shoulder_lift.pos": {
+        "current": 22.593406593406595,
+        "measured_min": 27.604395604395606,
+        "measured_max": 27.692307692307693
+      },
+      "elbow_flex.pos": {
+        "current": -15.340659340659341,
+        "measured_min": -18.065934065934066,
+        "measured_max": -16.043956043956044
+      }
+    }
+  ],
+  "experimental_outside_measured_geometry": true,
+  "warning": "Supervised exploratory vision validation; not a grasp or W8A8 success test."
+}

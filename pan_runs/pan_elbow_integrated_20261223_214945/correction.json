@@ -1,0 +1,111 @@
+{
+  "status": "complete",
+  "J": [
+    [
+      0.2052762620719933,
+      0.8608042342266109
+    ],
+    [
+      -5.067966828044841,
+      -0.9111123951962998
+    ]
+  ],
+  "anchor": [
+    229.15,
+    214.20499999999998
+  ],
+  "before_error_px": 33.91280608675236,
+  "after_error_px": 14.929462116845652,
+  "reduction_percent": 55.976918929520046,
+  "actual_joint_delta": [
+    4.659340659340659,
+    0.0,
+    2.197802197802197,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "moves": [
+    {
+      "axis": "shoulder_pan.pos",
+      "requested_deg": 2.0,
+      "actual_deg": 1.5824175824175823,
+      "joint_delta": [
+        1.5824175824175823,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "df": [
+        0.9412865415749287,
+        -7.975906038780977
+      ],
+      "before_error_px": 33.91280608675236,
+      "after_error_px": 26.88226695154082,
+      "prediction_error_px": 0.6180031555219143
+    },
+    {
+      "axis": "shoulder_pan.pos",
+      "requested_deg": 2.0,
+      "actual_deg": 1.4945054945054945,
+      "joint_delta": [
+        1.4945054945054945,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "df": [
+        0.7689691204564362,
+        -7.062849776876277
+      ],
+      "before_error_px": 26.88226695154082,
+      "after_error_px": 21.306481801302247,
+      "prediction_error_px": 0.6891980342734477
+    },
+    {
+      "axis": "shoulder_pan.pos",
+      "requested_deg": 2.0,
+      "actual_deg": 1.5824175824175821,
+      "joint_delta": [
+        1.5824175824175821,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "df": [
+        -0.1645345610564375,
+        -8.103203209714579
+      ],
+      "before_error_px": 21.306481801302247,
+      "after_error_px": 17.421674984543657,
+      "prediction_error_px": 0.4964506238688766
+    },
+    {
+      "axis": "elbow_flex.pos",
+      "requested_deg": 2.0,
+      "actual_deg": 2.197802197802197,
+      "joint_delta": [
+        0.0,
+        0.0,
+        2.197802197802197,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "df": [
+        2.235426547209328,
+        -1.1882870074795022
+      ],
+      "before_error_px": 17.421674984543657,
+      "after_error_px": 14.929462116845652,
+      "prediction_error_px": 0.8836735492954793
+    }
+  ],
+  "warning": "Supervised exploratory visual correction; not grasp success or fully autonomous deployment."
+}

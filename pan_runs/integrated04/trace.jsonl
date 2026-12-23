@@ -1,0 +1,7 @@
+{"time": 1798024356.532467, "status": "start_pose_recorded", "pose": [5.318681318681318, -103.64835164835165, 98.24175824175825, 75.12087912087912, 5.318681318681318, 44.607190412782955]}
+{"time": 1798024361.7643716, "status": "start_cube", "observed_cube": [224.11, 198.32], "anchor": [237.915, 211.26], "shift_px": 18.92145937817692, "green_frames": 20, "std": [0.0736545993132821, 0.09549214627391929]}
+{"time": 1798024361.7645898, "status": "cube_anchor_mismatch", "shift_px": 18.92145937817692}
+{"time": 1798024364.957828, "status": "start_verified", "pose": [5.318681318681318, -103.64835164835165, 98.24175824175825, 75.12087912087912, 5.318681318681318, 44.607190412782955], "cube": [224.11, 198.32]}
+{"time": 1798024381.1509326, "status": "handoff_settled", "reason": "preclose_guard", "pose": [5.318681318681318, -103.64835164835165, 98.24175824175825, 75.12087912087912, 5.318681318681318, 44.607190412782955], "local_rejections": ["shoulder_lift.pos differs by -127.385", "elbow_flex.pos differs by +108.484", "wrist_flex.pos differs by -2.725"]}
+{"time": 1798024381.2082288, "status": "stopped", "reason": "Outside local model: shoulder_lift.pos differs by -127.385; elbow_flex.pos differs by +108.484; wrist_flex.pos differs by -2.725"}
+{"time": 1798024381.2087471, "status": "run_end", "correction_considered": true, "policy_resumed": false}

@@ -1,0 +1,30 @@
+{
+  "status": "small_error",
+  "J": [
+    [
+      0.2052762620719933,
+      0.8608042342266109
+    ],
+    [
+      -5.067966828044841,
+      -0.9111123951962998
+    ]
+  ],
+  "anchor": [
+    229.15,
+    214.20499999999998
+  ],
+  "before_error_px": 0.1663908149823551,
+  "after_error_px": 0.1663908149823551,
+  "reduction_percent": 0.0,
+  "actual_joint_delta": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "moves": [],
+  "warning": "Supervised local vision validation; not a grasp or W8A8 success test."
+}
